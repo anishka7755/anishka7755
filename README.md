@@ -34,26 +34,26 @@ CS undergraduate at **IIIT Kota (2023–2027)** building full-stack, real-time, 
 
 ## 🚀 Featured Projects
 
-### 🕵️ [CaseZero](https://github.com/YOUR-USERNAME/CaseZero): AI Murder Mystery Web App
+### 🕵️ [CaseZero](https://github.com/anishka7755/CaseZero): AI Murder Mystery Web App
 *Next.js 16, React 19, TypeScript, Tailwind CSS 4, FastAPI, SQLAlchemy, SQLite, Gemini API, GitHub Actions*
 A cyber-noir detective game with 3 curated mysteries, server-side cipher decryption, and persistent per-user interrogation chat history. Gemini prompts are grounded in structured case facts to prevent narrative drift, with answer-leak protection and API quota safeguards (per-user caps, global circuit breaker, per-IP rate limiting). CI via GitHub Actions; deployed on Render + Vercel.
-🔗 [Live](#) · [GitHub](https://github.com/YOUR-USERNAME/CaseZero)
+🔗 [Live](#) 
 
-### 🐾 [PawConnect](https://github.com/YOUR-USERNAME/PawConnect)
+### 🐾 [PawConnect](https://github.com/anishka7755/Pawconnect)
 *React 19, Node.js, Express.js, MongoDB, Socket.IO, JWT, Cloudinary, React Leaflet, Chart.js*
 A rescue and adoption platform with a multi-tier REST API (8 route modules), JWT auth with 4-level RBAC (citizens, volunteers, adopters, admins), real-time Socket.IO chat and notifications, geocoded maps, and 4 live Chart.js dashboards.
-🔗 [Live](#) · [GitHub](https://github.com/YOUR-USERNAME/PawConnect)
+🔗 [Live](#) 
 
-### 🏠 [BondSpace](https://github.com/YOUR-USERNAME/BondSpace)
+### 🏠 [BondSpace](https://github.com/anishka7755/BondSpace)
 *React.js, Tailwind CSS, Node.js, Express.js, MongoDB, Socket.IO, JWT, Omnidim.io*
 Led a 3-member team in a 30-hour hackathon to build a roommate and co-living matching platform with a voice-first micro-survey (Voice AI), explainable compatibility scoring, real-time messaging, and shared expense tracking.
-🔗 [Live](#) · [GitHub](https://github.com/YOUR-USERNAME/BondSpace)
+🔗 [Live](#) 
 
 ---
 
 ## 🤝 Let's Connect
 
-- 🌐 **Portfolio:** [add link](#)
+- 🌐 **Portfolio:** [link](https://anishka7755.github.io/my-portfoliio/)
 - 💼 **LinkedIn:** [linkedin.com/in/anishkaaaaa](https://www.linkedin.com/in/anishkaaaaa/)
 - 📧 **Email:** [anishkaverma046@gmail.com](mailto:anishkaverma046@gmail.com)
 
