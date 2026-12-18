@@ -1,6 +1,5 @@
 # 👋 Hi, I'm Anishka
 ### 💻 Web Developer | 🎨 Designer 
-![INOANWRD_output_0](https://github.com/user-attachments/assets/c8c8baa9-c0a0-446e-90a7-dff7a42e85e4)
 
 
 
